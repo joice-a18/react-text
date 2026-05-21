@@ -5,14 +5,16 @@ export default function Color ({colonio}) {
         width:"100px",
         borderRadius:"6px",
         fontWeght:"400",
+        padding:"8px 6px",
+
     }
     return(
         <>
         
-        <div style={boot}>
+        <button style={boot}>
             {colonio
             }
-        </div>
+        </button>
         
         </>
     )
